@@ -1,3 +1,4 @@
+- [Transferring human thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/) direct mapping the eeg data to semantic representation #technique#neuraltech#model
 - [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) a monospaced Luciole for terminals and code #typography#tui
 - [pithings/unkernel](https://github.com/pithings/unkernel#-performance) linux kernel inside browser #wasm#linux#library#vm
 - [antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher) #tool#extension
