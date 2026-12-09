@@ -1,3 +1,4 @@
+- [State of AI 2026](https://openrouter.ai/state-of-ai/2026) agentic take off and traffic tracking #survey#technique#datadriven
 - [bruceblay/materia-ui](https://github.com/bruceblay/materia-ui) Final Fantasy UI Components #library#component#gamedev#typography
 - [Transferring human thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/) direct mapping the eeg data to semantic representation #technique#neuraltech#model
 - [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) a monospaced Luciole for terminals and code #typography#tui
