@@ -1,3 +1,4 @@
+- [play_music_theory](https://playmusictheory.net/play) drawing as music instrument, really good sound quality #soundengineering#art#audio
 - [Best Advice: Think About the World](https://www.linkedin.com/pulse/best-advice-think-world-john-maeda/) look beyond infinite corridor to think about the next problems #philosophy
 - [Cactus](https://cactuscompute.com) tiny foundation models for local devices #model#selfhosted#performance#speech#computervision#llm
 - [State of AI 2026](https://openrouter.ai/state-of-ai/2026) agentic take off and traffic tracking #survey#technique#datadriven
