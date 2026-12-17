@@ -1,3 +1,4 @@
+- [HackerBooks](https://hackerbooks.org/top) booked recommended by Hacker News #resource
 - [play_music_theory](https://playmusictheory.net/play) drawing sketch as music instrument, really good sound quality #soundengineering#art#audio
 - [Best Advice: Think About the World](https://www.linkedin.com/pulse/best-advice-think-world-john-maeda/) look beyond infinite corridor to think about the next problems #philosophy
 - [Cactus](https://cactuscompute.com) tiny foundation models for local devices #model#selfhosted#performance#speech#computervision#llm
