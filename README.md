@@ -1,3 +1,4 @@
+- [Shellvetica](https://eieio.games/shellvetica/) Encode unix into a font #typography#hack
 - [Doomfont: a Doom-style shooter inside a font](https://cemiu.net/doomfont/) encode doom into a font #typography#hack
 - [HackerBooks](https://hackerbooks.org/top) booked recommended by HackerNews #resource
 - [play_music_theory](https://playmusictheory.net/play) drawing sketch as music instrument, really good sound quality #soundengineering#art#audio
