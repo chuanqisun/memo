@@ -1,3 +1,4 @@
+- [Doomfont: a Doom-style shooter inside a font](https://cemiu.net/doomfont/) encode doom into a font #typography#hack
 - [HackerBooks](https://hackerbooks.org/top) booked recommended by HackerNews #resource
 - [play_music_theory](https://playmusictheory.net/play) drawing sketch as music instrument, really good sound quality #soundengineering#art#audio
 - [Best Advice: Think About the World](https://www.linkedin.com/pulse/best-advice-think-world-john-maeda/) look beyond infinite corridor to think about the next problems #philosophy
