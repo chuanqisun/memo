@@ -1,3 +1,4 @@
+- [paulirish/chromatype](https://github.com/paulirish/chromatype) bake syntax highlighting into web font #typography#hack
 - [Shellvetica](https://eieio.games/shellvetica/) Encode unix into a font #typography#hack
 - [Doomfont: a Doom-style shooter inside a font](https://cemiu.net/doomfont/) encode doom into a font #typography#hack
 - [HackerBooks](https://hackerbooks.org/top) booked recommended by HackerNews #resource
