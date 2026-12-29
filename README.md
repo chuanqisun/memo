@@ -1,3 +1,4 @@
+- [kantiai/kanti-tts](https://github.com/kantiai/kanti-tts) text to speech that fits in ESP32 #speech#nlp#embedded#library
 - [fournarin/claymation](https://github.com/fournarin/claymation) 2d to 3d drawing lines to make clay animation #animation#draw#art#tool#graphics
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) remote desktop streaming via webrtc #tool#performance#desktop
 - [atom63/evertake](https://github.com/atom63/evertake) programmatic script writing and screen recording #tool#video
