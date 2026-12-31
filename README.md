@@ -1,4 +1,4 @@
-- [Omnifixo](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering) Magnetic ball joint helping hands for soldering #tool#electroncis
+- [Omnifixo](https://omnifixo.com/en-us) Magnetic ball joint helping hands for soldering #tool#electroncis
 - [kantiai/kanti-tts](https://github.com/kantiai/kanti-tts) text to speech that fits in ESP32 #speech#nlp#embedded#library
 - [fournarin/claymation](https://github.com/fournarin/claymation) 2d to 3d drawing lines to make clay animation #animation#draw#art#tool#graphics
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) remote desktop streaming via webrtc #tool#performance#desktop
