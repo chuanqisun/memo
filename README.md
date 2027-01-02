@@ -1,3 +1,4 @@
+- [cnbeining/code-vad](https://github.com/cnbeining/code-vad) speech activation detection #library#embedded#performance#nlp#speech
 - [Omnifixo](https://omnifixo.com/en-us) Magnetic ball joint helping hands for soldering #tool#electroncis
 - [kantiai/kanti-tts](https://github.com/kantiai/kanti-tts) text to speech that fits in ESP32 #speech#nlp#embedded#library
 - [fournarin/claymation](https://github.com/fournarin/claymation) 2d to 3d drawing lines to make clay animation #animation#draw#art#tool#graphics
